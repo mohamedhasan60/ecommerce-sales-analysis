@@ -10,20 +10,20 @@
 
 ---
 
-## 🚀 Key Business Insights
+##  Key Business Insights
 
 | Metric | Value |
 |--------|-------|
-| 💰 Total Revenue | ₹78,592,678 |
-| 📦 Total Orders | 121,180 |
-| 🧾 Average Order Value | ₹649 |
-| 🏆 Top Category | Set |
-| 🗺️ Top State | Maharashtra |
-| 👕 Most Popular Size | M |
+|  Total Revenue | ₹78,592,678 |
+|  Total Orders | 121,180 |
+|  Average Order Value | ₹649 |
+|  Top Category | Set |
+|  Top State | Maharashtra |
+|  Most Popular Size | M |
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ecommerce-sales-analysis/
@@ -38,7 +38,7 @@ ecommerce-sales-analysis/
 
 ---
 
-## 🔍 Analysis Breakdown
+##  Analysis Breakdown
 
 ### 1. Data Cleaning & Preprocessing
 - Removed unnecessary columns
@@ -55,19 +55,19 @@ ecommerce-sales-analysis/
 
 ---
 
-## 📊 Visualizations
+##  Visualizations
 
 | Chart | Insight |
 |-------|---------|
-| 📊 Bar Chart | Total Sales by Category |
-| 📈 Line Chart | Monthly Sales Trend |
-| 📊 Horizontal Bar | Top 10 States by Revenue |
-| 🥧 Donut Chart | Order Status Distribution |
-| 📊 Bar Chart | Quantity Sold by Size |
+|  Bar Chart | Total Sales by Category |
+|  Line Chart | Monthly Sales Trend |
+|  Horizontal Bar | Top 10 States by Revenue |
+|  Donut Chart | Order Status Distribution |
+|  Bar Chart | Quantity Sold by Size |
 
 ---
 
-## 🛠️ Tools & Libraries
+##  Tools & Libraries
 
 | Tool | Purpose |
 |------|---------|
@@ -79,7 +79,7 @@ ecommerce-sales-analysis/
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 # 1. Clone the repository
@@ -94,7 +94,7 @@ jupyter notebook Ecommerce_Sales.ipynb
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 - **Source:** [Kaggle — Amazon Sale Report](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data)
 - **Size:** 121,180 orders
@@ -102,7 +102,7 @@ jupyter notebook Ecommerce_Sales.ipynb
 
 ---
 
-## 👤 Author
+##  Author
 
 **Mohamed Elgohary** — Data Analyst | Junior AI Engineer | N8N Automation
 
